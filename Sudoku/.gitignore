@@ -1,0 +1,20 @@
+# Build files
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.a
+*.out
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE settings
+*.user
+*.log

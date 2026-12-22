@@ -1,5 +1,0 @@
-/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/CMakeFiles/Sudoku.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/CMakeFiles/edit_cache.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/CMakeFiles/rebuild_cache.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/CMakeFiles/Sudoku_autogen_timestamp_deps.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/CMakeFiles/Sudoku_autogen.dir

@@ -1,5 +1,0 @@
-/home/sona/Desktop/CourseWork/Sudoku/build/CMakeFiles/Sudoku.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/CMakeFiles/edit_cache.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/CMakeFiles/rebuild_cache.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/CMakeFiles/Sudoku_autogen_timestamp_deps.dir
-/home/sona/Desktop/CourseWork/Sudoku/build/CMakeFiles/Sudoku_autogen.dir
