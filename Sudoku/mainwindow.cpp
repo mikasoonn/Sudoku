@@ -18,21 +18,9 @@
 #include <QRadialGradient>
 #include <QGraphicsDropShadowEffect>
 
-// ============================================================
-//  "Soft Aurora" design helpers (visual only, no game logic)
-//
-//  Palette
-//    ink          #2D2A6E   main text
-//    indigo       #4B3FD1   titles
-//    violet       #6C5CE7   accent / user numbers
-//    pink         #FF7EB6   accent gradient end
-//    line         #DCD6F7   thin grid lines, borders
-//    soft         #F3F0FF   fixed cells, hover
-// ============================================================
+
 namespace
 {
-
-// Pastel gradient background with soft glowing "aurora" blobs.
 class AuroraBackground : public QWidget
 {
 public:
