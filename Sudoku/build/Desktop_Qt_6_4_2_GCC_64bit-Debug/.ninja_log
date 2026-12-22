@@ -1,0 +1,9 @@
+# ninja log v5
+3	479	1797433244901260517	Sudoku_autogen/timestamp	9e55eb2c54d74c9c
+3	479	1797433244901260517	Sudoku_autogen/mocs_compilation.cpp	9e55eb2c54d74c9c
+3	479	1797433244901260517	/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/Sudoku_autogen/timestamp	9e55eb2c54d74c9c
+3	479	1797433244901260517	/home/sona/Desktop/CourseWork/Sudoku/build/Desktop_Qt_6_4_2_GCC_64bit-Debug/Sudoku_autogen/mocs_compilation.cpp	9e55eb2c54d74c9c
+479	2967	1797433247403254634	CMakeFiles/Sudoku.dir/Sudoku_autogen/mocs_compilation.cpp.o	2e94c376c38d0493
+479	3043	1797433247479254456	CMakeFiles/Sudoku.dir/main.cpp.o	76fa9e2a87056cb5
+480	3137	1797433247573254235	CMakeFiles/Sudoku.dir/mainwindow.cpp.o	ecf6efbdae1d30bd
+3137	3643	1797433248073253060	Sudoku	4226e62365e8cfe0
